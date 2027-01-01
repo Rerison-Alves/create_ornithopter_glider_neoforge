@@ -1,6 +1,5 @@
 {
-  "creativetab.createornithopterglider_tab": "Create: Ornithopter Glider",
-
+  "creativetab.createornithopterglider_tab": "Разработчик: Ornithopter Glider",
   "item.createornithopterglider.ornithopterglider": "Планёр-орнитоптер",
   "item.createornithopterglider.ornithopterglider_light_gray": "Светло-серый планёр-орнитоптер",
   "item.createornithopterglider.ornithopterglider_gray": "Серый планёр-орнитоптер",
@@ -17,7 +16,6 @@
   "item.createornithopterglider.ornithopterglider_purple": "Фиолетовый планёр-орнитоптер",
   "item.createornithopterglider.ornithopterglider_magenta": "Пурпурный планёр-орнитоптер",
   "item.createornithopterglider.ornithopterglider_pink": "Розовый планёр-орнитоптер",
-
   "item.createornithopterglider.wing_mesh": "Парусина",
   "item.createornithopterglider.wing_mesh_light_gray": "Светло-серая парусина",
   "item.createornithopterglider.wing_mesh_gray": "Серая парусина",
@@ -34,10 +32,8 @@
   "item.createornithopterglider.wing_mesh_purple": "Фиолетовая парусина",
   "item.createornithopterglider.wing_mesh_magenta": "Пурпурная парусина",
   "item.createornithopterglider.wing_mesh_pink": "Розовая парусина",
-
   "item.createornithopterglider.elytra_piece": "Элитра",
   "item.createornithopterglider.rope": "Трос планёра-орнитоптера",
-
-  "key.category.createornithopterglider.ornithopter": "Create: Ornithopter Glider",
+  "key.category.createornithopterglider.ornithopter": "Разработчик: Ornithopter Glider",
   "key.createornithopterglider.boost_glider": "Взмахнуть крыльями планёра"
 }
